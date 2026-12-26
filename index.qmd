@@ -34,24 +34,25 @@ Faculty of Science and Technology (REALTEK) &middot; Ås, Norway
 </div>
 </div>
 
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:2.5rem;">
-<div style="background:#f7f9fc;border-radius:8px;padding:1rem;text-align:center;">
-<div style="font-size:1.8rem;font-weight:700;color:#1a3a5c;" id="stat-pubs">106</div>
-<div style="font-size:0.78rem;color:#6c757d;margin-top:2px;">Publications</div>
-</div>
-<div style="background:#f7f9fc;border-radius:8px;padding:1rem;text-align:center;">
-<div style="font-size:1.8rem;font-weight:700;color:#1a3a5c;" id="stat-cites">2039</div>
-<div style="font-size:0.78rem;color:#6c757d;margin-top:2px;">Citations</div>
-</div>
-<div style="background:#f7f9fc;border-radius:8px;padding:1rem;text-align:center;">
-<div style="font-size:1.8rem;font-weight:700;color:#1a3a5c;">9</div>
-<div style="font-size:0.78rem;color:#6c757d;margin-top:2px;">Active PhD students</div>
-</div>
-<div style="background:#f7f9fc;border-radius:8px;padding:1rem;text-align:center;">
-<div style="font-size:1.8rem;font-weight:700;color:#1a3a5c;">8</div>
-<div style="font-size:0.78rem;color:#6c757d;margin-top:2px;">Research projects</div>
-</div>
-</div>
+<div id="stats-row" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:2.5rem;"></div>
+
+<script>
+// ═══════════════════════════════════════════════════════
+//  EDIT THE NUMBERS HERE (the only place you need to touch)
+// ═══════════════════════════════════════════════════════
+const STATS = [
+  {value: "116",    label: "Publications"},
+  {value: "2,130+", label: "Citations"},
+  {value: "9",      label: "Active PhD students"},
+  {value: "8",      label: "Research projects"}
+];
+// ═══════════════════════════════════════════════════════
+document.getElementById("stats-row").innerHTML = STATS.map(s =>
+  `<div style="background:#f7f9fc;border-radius:8px;padding:1rem;text-align:center;">
+     <div style="font-size:1.8rem;font-weight:700;color:#1a3a5c;">${s.value}</div>
+     <div style="font-size:0.78rem;color:#6c757d;margin-top:2px;">${s.label}</div>
+   </div>`).join("");
+</script>
 
 <div style="display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;margin-bottom:2.5rem;">
 <div>
@@ -237,14 +238,4 @@ function toggleAllNews() {
 }
 
 renderNews();
-</script>
-
-<script>
-fetch('assets/stats.json')
-  .then(r => r.json())
-  .then(s => {
-    if(s.citations) document.getElementById('stat-cites').textContent = s.citations;
-    if(s.publications) document.getElementById('stat-pubs').textContent = s.publications;
-  })
-  .catch(() => {});
 </script>
