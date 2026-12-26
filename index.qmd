@@ -42,7 +42,7 @@ Faculty of Science and Technology (REALTEK) &middot; Ås, Norway
 // ═══════════════════════════════════════════════════════
 const STATS = [
   {value: "116",    label: "Publications"},
-  {value: "2,130+", label: "Citations"},
+  {value: "2,170+", label: "Citations"},
   {value: "9",      label: "Active PhD students"},
   {value: "8",      label: "Research projects"}
 ];
