@@ -17,6 +17,12 @@ All publications with links to full text. Filter by research theme, application 
 const PUBS = [
 
   // ── 2027 ──────────────────────────────────────────────
+  {y:2027,t:"Continual Test-Time Adaptation via Entropy Sensitivity-Guidance in Strict Online Setting",
+   au:"Doloriel C.T.C., Zhang Y., Siddiqui M.S., Stevik T.K., Al Machot F., Liland K.H. et al.",
+   v:"WACV 2027 · arXiv:2608.29920",
+   url:"https://arxiv.org/abs/2608.29920",
+   r:["trust","dl"],a:[],tp:"C"},
+
   {y:2027,t:"A Clinically-Grounded, Hardware-Efficient Framework for Wrist-Worn Recognition of Activities of Daily Living",
    au:"Demrozi F., Al Machot F.",
    v:"Design, Automation and Test in Europe Conference (DATE 2027) · Dresden, Germany",
@@ -29,6 +35,36 @@ const PUBS = [
    r:["trust","dl"],a:[],tp:"C"},
 
   // ── 2026 ──────────────────────────────────────────────
+  {y:2026,t:"Toward Autonomous Extraction and Building of Machine-Readable Molecular Models from Publications Using Large Language Models",
+   au:"Fleckenstein F., Rodin V., Dieudonné I., Al Machot F., Chiacchiera S. et al.",
+   v:"Journal of Chemical Information and Modeling · Vol. 66(20), pp. 13383–13396 · ACS",
+   url:"https://zenodo.org/records/17178832",
+   r:["dl"],a:[],tp:"J"},
+
+  {y:2026,t:"A Motion-Conditioned Physics-Integrated Recurrent Framework for Moving-Boundary Flow Prediction",
+   au:"Mian H.H., Al Machot F., Keprate A., Ullah H., Siddiqui M.S.",
+   v:"SSRN Preprint 6946084",
+   url:"https://papers.ssrn.com/abstract=6946084",
+   r:["eff","dl"],a:["energy"],tp:"J"},
+
+  {y:2026,t:"Robust Online Ensembling without Retraining: Leakage-Free Gating for Forecasting under Drift",
+   au:"Ahmad H.A., Mortazavi S.K., Benarbia T., Al Machot F., Kyamakya K.",
+   v:"Procedia Computer Science · Vol. 296, pp. 682–689 · Elsevier",
+   url:"https://doi.org/10.13140/RG.2.2.33339.37924",
+   r:["eff"],a:[],tp:"J"},
+
+  {y:2026,t:"A Biologically Informed Compartment Model for Mpox Transmission Dynamics",
+   au:"Kasereka S.K., Al Machot F., Kabengele E.M., Kyamakya K.",
+   v:"Procedia Computer Science · Vol. 290, pp. 142–151 · Elsevier",
+   url:"https://www.sciencedirect.com/science/article/pii/S1877050926030140",
+   r:["eff"],a:["health"],tp:"J"},
+
+  {y:2026,t:"Exploratory Energy-Budget Analysis of a Floating Wind Turbine Wake Under Pitch and Roll Motions",
+   au:"Mian H.H., Al Machot F., Keprate A., Ullah H., Siddiqui M.S.",
+   v:"International Conference on Offshore Mechanics and Arctic Engineering (OMAE 2026) · ASME",
+   url:"https://asmedigitalcollection.asme.org/OMAE/proceedings-abstract/OMAE2026/89473/V001T01A038/1235570",
+   r:["eff"],a:["energy"],tp:"C"},
+
   {y:2026,t:"Reliability-First Spatio-Temporal Graph Forecasting: A Survey and Traffic-Domain Benchmark for Calibration, Robustness, and Explanation Diagnostics",
    au:"Ahmad H.A., Mortazavi S.K., Benarbia T., Al Machot F., Kyamakya K.",
    v:"IEEE Access · IEEE",
@@ -111,6 +147,12 @@ const PUBS = [
    url:"#",r:["eff","dl"],a:["health"],tp:"C"},
 
   // ── 2025 ──────────────────────────────────────────────
+  {y:2025,t:"Synopsis of Core Concepts for Explainable-AI-Ready Data and Models",
+   au:"Horsch M.T., Scholze S., Al Machot F.",
+   v:"Designing the Conceptual Landscape for a XAIR Validation Infrastructure · Springer",
+   url:"https://link.springer.com/book/9783031892738",
+   r:["trust"],a:[],tp:"Ch"},
+
   {y:2025,t:"Deep Learning-Based Models for Paddy Disease Classification and Segmentation: An Experimental Review",
    au:"Tasfe M., Nivrito A., Al Machot F., Ullah M., Cheikh F.A., Ullah H.",
    v:"IEEE Access",
@@ -393,6 +435,12 @@ const PUBS = [
    url:"https://link.springer.com/content/pdf/10.1007/s42979-022-01116-x.pdf",r:["trust"],a:["health"],tp:"J"},
 
   // ── 2021 ──────────────────────────────────────────────
+  {y:2021,t:"Sentimental Analysis of COVID-19 Related Messages in Social Networks by Involving an N-Gram Stacked Autoencoder Integrated in an Ensemble Learning Scheme",
+   au:"Kandasamy V., Trojovský P., Al Machot F., Kyamakya K., Bacanin N., Askar S.S., Abouhawwash M.",
+   v:"Sensors · Vol. 21(22), 7582 · MDPI",
+   url:"https://www.mdpi.com/1424-8220/21/22/7582",
+   r:["dl"],a:[],tp:"J"},
+
   {y:2021,t:"Human Emotion Modeling (HEM): An Interface for IoT Systems",
    au:"Elkobaisi M.R., Al Machot F.",
    v:"Journal of Ambient Intelligence and Humanized Computing · Springer",
@@ -425,6 +473,12 @@ const PUBS = [
    url:"https://www.mdpi.com/2076-3417/10/18/6221/pdf",r:["trust","dl"],a:[],tp:"J"},
 
   // ── 2019 ──────────────────────────────────────────────
+  {y:2019,t:"LipidXplorer 1.2.8 and 1.2.8.1",
+   au:"Al Machot F., Hoffmann N., Miranda Ackerman J., Schwudke D.",
+   v:"Software · Zenodo · v1.2.8 (Oct 2019), v1.2.8.1 (Dec 2019)",
+   url:"https://zenodo.org/record/3570469",
+   r:[],a:["bio"],tp:"S"},
+
   {y:2019,t:"A Deep-Learning Model for Subject-Independent Human Emotion Recognition Using Electrodermal Activity Sensors",
    au:"Al Machot F., Elmachot A., Ali M., Al Machot E., Kyamakya K.",
    v:"Sensors",
@@ -540,6 +594,12 @@ const PUBS = [
    url:"#",r:["eff"],a:[],tp:"C"},
 
   // ── 2014 ──────────────────────────────────────────────
+  {y:2014,t:"Quality Determination in Data Acquisition",
+   au:"Junghans R., Grüner K., Kyamakya K., Fasih A., Al Machot F. et al.",
+   v:"European Patent EP 2790165 A1 · Application EP 13162865.3",
+   url:"https://data.epo.org/gpi/EP2790165A1",
+   r:[],a:["auto"],tp:"P"},
+
   {y:2014,t:"Behavior Modeling and Reasoning for Ambient Support: HCM-L Modeler",
    au:"Al Machot F., Mayr H.C., Michael J.",
    v:"27th International Conference on Industrial, Engineering and Other Applications of Applied Intelligent Systems (IEA/AIE) · Springer LNAI",
@@ -561,6 +621,12 @@ const PUBS = [
    url:"#",r:["dl"],a:["health"],tp:"C"},
 
   // ── 2012 ──────────────────────────────────────────────
+  {y:2012,t:"Autonomous Systems: Developments and Trends",
+   au:"Unger H., Kyamakya K., Kacprzyk J. (Eds.)",
+   v:"Studies in Computational Intelligence (SCI Vol. 391) · Springer",
+   url:"https://doi.org/10.1007/978-3-642-24806-1",
+   r:["eff"],a:["auto"],tp:"B"},
+
   {y:2012,t:"A Novel Real-Time Emotion Detection System for Advanced Driver Assistance Systems",
    au:"Al Machot F., Haj Mosa A., Fasih A., Schwarzlmüller C., Ali M., Kyamakya K.",
    v:"Autonomous Systems: Developments and Trends · Springer",
@@ -675,6 +741,8 @@ function render(){
       if(p.tp==='C') badges+=pill('Conference','background:#f1efe8;color:#444441',';margin-right:4px;margin-top:4px;display:inline-block');
       if(p.tp==='B') badges+=pill('Book','background:#eaf3de;color:#27500a',';margin-right:4px;margin-top:4px;display:inline-block');
       if(p.tp==='Ch') badges+=pill('Chapter','background:#fbeaf0;color:#72243e',';margin-right:4px;margin-top:4px;display:inline-block');
+      if(p.tp==='S') badges+=pill('Software','background:#e6f4f1;color:#0b5345',';margin-right:4px;margin-top:4px;display:inline-block');
+      if(p.tp==='P') badges+=pill('Patent','background:#fdf2e9;color:#7e5109',';margin-right:4px;margin-top:4px;display:inline-block');
       if(p.award) badges+=pill('★ '+p.award,'background:#FAEEDA;color:#633806',';margin-right:4px;margin-top:4px;display:inline-block');
       const href=p.url&&p.url!='#'?`href="${p.url}" target="_blank"`:'';
       html+=`<div style="padding:10px 0;border-bottom:1px solid #eef0f4;">
@@ -729,6 +797,8 @@ document.getElementById('pub-app').innerHTML=`
     ${fpill('Conference','t','C',false)}
     ${fpill('Book','t','B',false)}
     ${fpill('Chapter','t','Ch',false)}
+    ${fpill('Software','t','S',false)}
+    ${fpill('Patent','t','P',false)}
   </div>
   <div id="pub-counts" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;"></div>
   <div id="pub-total" style="font-size:13px;color:#6c757d;margin-bottom:4px;"></div>
