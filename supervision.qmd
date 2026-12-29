@@ -19,6 +19,14 @@ const STUDENTS = [
   {cat:"phd-grad", name:"Ali Deeb",
    topic:"Artificial Intelligence-based Analog/Mixed Signals Designs Structure Recognition",
    inst:"University of Klagenfurt & INFINEON, Austria", role:"Main supervisor", period:"Expected defense 10.03.2026"},
+   
+     {cat:"phd-grad", name:"Haris Hameed Mian",
+   topic:"Intelligent CFD Methods for the Simulation of Aerodynamic Flow in Offshore Wind Turbines",
+   inst:"Norwegian University of Life Sciences (NMBU)", role:"Co-supervisor", period:"Completed"},
+
+     {cat:"phd-grad", name:"Abdalrahman Mahmoud A. M. Ibrahim",
+   topic:"The Cognitive Stack: Bridging Topological Perception and Semantic Reasoning for Grounded Embodied Intelligence",
+   inst:"University of Klagenfurt, Austria", role:"Co-supervisor", period:"Completed"},
 
   // ── PhD — Current Main ─────────────────────────────────
   {cat:"phd-main", name:"Rusith Chamara Hathurusinghe Dewage",
@@ -34,9 +42,6 @@ const STUDENTS = [
    inst:"Norwegian University of Life Sciences (NMBU)", role:"Main supervisor", period:"2024–2027"},
 
   // ── PhD — Current Co ───────────────────────────────────
-  {cat:"phd-co", name:"Haris Hameed Mian",
-   topic:"Intelligent CFD Methods for the Simulation of Aerodynamic Flow in Offshore Wind Turbines",
-   inst:"Norwegian University of Life Sciences (NMBU)", role:"Co-supervisor", period:"Current"},
 
   {cat:"phd-co", name:"Chandler Timm C. Doloriel",
    topic:"Enhancing Aquaculture Technologies Through Artificial Intelligence",
@@ -48,10 +53,6 @@ const STUDENTS = [
 
   {cat:"phd-co", name:"Mohamed Mohsen Ahmed Salem",
    topic:"AI-Enabled Automation for the Future of Semiconductor Design and Development Workflows",
-   inst:"University of Klagenfurt, Austria", role:"Co-supervisor", period:"Current"},
-
-  {cat:"phd-co", name:"Abdalrahman Mahmoud A. M. Ibrahim",
-   topic:"The Cognitive Stack: Bridging Topological Perception and Semantic Reasoning for Grounded Embodied Intelligence",
    inst:"University of Klagenfurt, Austria", role:"Co-supervisor", period:"Current"},
 
 {cat:"phd-co", name:"Trygve Grobstok Skjeseth",
